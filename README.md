@@ -1,5 +1,7 @@
 # Foedus Blockchain
 
+[![Tests](https://github.com/codila125/foedus-blockchain/actions/workflows/test.yml/badge.svg)](https://github.com/codila125/foedus-blockchain/actions/workflows/test.yml) [![Release](https://github.com/codila125/foedus-blockchain/actions/workflows/release.yml/badge.svg)](https://github.com/codila125/foedus-blockchain/actions/workflows/release.yml) [![License: MIT](https://img.shields.io/github/license/codila125/foedus-blockchain.svg)](LICENSE)
+
 ![Cover](images/cover-template.png)
 
 <p align="center">
